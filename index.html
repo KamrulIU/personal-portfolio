@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Md. Kamrul Hossain — Geography and Environment Researcher</title>
+<meta name="description" content="Geography and Environment researcher working on GIS, remote sensing, environmental monitoring and health risk assessment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f2f5f7; --surface:#ffffff; --ink:#14202b; --muted:#566674;
+  --line:#d3dbe1; --accent:#0a6a86; --accent-soft:#dcedf2; --warn:#8a5a00; --warn-soft:#f6ead0; --ok:#1f6b45; --ok-soft:#e1f2e8;
+  --serif:"Newsreader",Georgia,"Times New Roman",serif;
+  --sans:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e151b; --surface:#151e26; --ink:#e5ecf1; --muted:#93a3b0;
+    --line:#26333d; --accent:#62c4de; --accent-soft:#16303a; --warn:#e7c06a; --warn-soft:#352b12; --ok:#8fd6ae; --ok-soft:#173326;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e151b; --surface:#151e26; --ink:#e5ecf1; --muted:#93a3b0;
+  --line:#26333d; --accent:#62c4de; --accent-soft:#16303a; --warn:#e7c06a; --warn-soft:#352b12; --ok:#8fd6ae; --ok-soft:#173326;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:56px 24px 40px;display:grid;grid-template-columns:280px 1fr;gap:64px}
+aside{position:sticky;top:48px;align-self:start}
+.photo{width:176px;height:176px;border-radius:50%;object-fit:cover;object-position:center 12%;background:var(--accent-soft);border:1px solid var(--line);display:block}
+h1{font:600 clamp(2.3rem,4.6vw,3rem)/1.05 var(--serif);letter-spacing:-.02em;margin:24px 0 8px}
+.role{color:var(--muted);margin:0 0 20px;font-size:.95rem}
+.links{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:8px 16px}
+.links a{font-weight:500;text-decoration:none;border-bottom:1px solid var(--line)}
+.links a:hover{border-color:var(--accent)}
+nav{margin-top:32px;display:flex;flex-direction:column;gap:4px;border-left:2px solid var(--line)}
+nav a{color:var(--muted);text-decoration:none;padding:2px 14px;margin-left:-2px;border-left:2px solid transparent}
+nav a:hover,nav a.on{color:var(--ink);border-left-color:var(--accent)}
+.theme{margin-top:28px;background:none;border:1px solid var(--line);color:var(--muted);font:inherit;font-size:.85rem;padding:4px 12px;border-radius:999px;cursor:pointer}
+.theme:hover{color:var(--ink);border-color:var(--accent)}
+main section{padding-bottom:48px;scroll-margin-top:32px}
+h2{font:600 1.7rem/1.2 var(--serif);margin:0 0 16px}
+h3.sub{font:600 1.05rem/1.3 var(--serif);margin:28px 0 0;color:var(--muted)}
+p{margin:0 0 14px;max-width:68ch}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:20px 0 0}
+.tags li{background:var(--accent-soft);color:var(--accent);padding:3px 12px;border-radius:999px;font-size:.88rem;font-weight:500}
+.news{list-style:none;padding:0;margin:0}
+.news li{display:grid;grid-template-columns:84px 1fr;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+.news time{color:var(--muted);font-size:.9rem}
+.pubs{list-style:none;padding:0;margin:0}
+.pub{padding:18px 0;border-bottom:1px solid var(--line)}
+.pub h4{font:600 1.08rem/1.4 var(--serif);margin:0 0 4px}
+.pub h4 a{color:var(--ink);text-decoration:none}
+.pub h4 a:hover{color:var(--accent);text-decoration:underline}
+.authors{font-size:.92rem;margin:0 0 2px}
+.venue{color:var(--muted);font-size:.88rem;margin:0}
+.badge{display:inline-block;font:500 .75rem/1 var(--sans);padding:3px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn);margin-left:8px;vertical-align:2px}
+.badge.ok{background:var(--ok-soft);color:var(--ok)}
+.edu{list-style:none;padding:0;margin:0}
+.edu li{padding:10px 0;border-bottom:1px solid var(--line)}
+.edu b{font-weight:600}
+.edu span{display:block;color:var(--muted);font-size:.92rem}
+footer{max-width:1080px;margin:0 auto;padding:24px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+@media (max-width:820px){
+  .wrap{grid-template-columns:1fr;gap:32px;padding-top:32px}
+  aside{position:static}
+  nav{flex-direction:row;flex-wrap:wrap;border-left:0;gap:6px 16px}
+  nav a{padding:0;margin:0;border:0}
+  .news li{grid-template-columns:1fr;gap:0}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <aside>
+    <img class="photo" src="kamrul-hossain.webp" alt="Portrait of Md. Kamrul Hossain">
+    <h1>Md. Kamrul Hossain</h1>
+    <p class="role">Geography and Environment researcher<br>Teaching Assistant, Universiti Pendidikan Sultan Idris, Malaysia</p>
+    <ul class="links">
+      <li><a href="mailto:mdkamrulhossain129@gmail.com">Email</a></li>
+      <li><a href="Kamrul-Hossain-CV.pdf">CV</a></li>
+      <li><a href="https://scholar.google.com/scholar?q=Md.+Kamrul+Hossain+Geography+Environment">Scholar</a></li>
+      <li><a href="https://github.com/KamrulIU">GitHub</a></li>
+    </ul>
+    <nav id="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#news">News</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+    </nav>
+    <button class="theme" id="theme" type="button">Toggle theme</button>
+  </aside>
+
+  <main id="main">
+    <section id="about">
+      <h2>About</h2>
+      <p>I am a Geography and Environment researcher with a strong academic background and experience in interdisciplinary environmental research. My research focuses on Remote Sensing, GIS, Earth Observation, environmental monitoring, climate resilience, and spatial risk assessment. I have contributed to UGC- and NST-funded research projects and published research in Scopus-indexed journals. Currently, I serve as a Teaching Assistant at Universiti Pendidikan Sultan Idris (UPSI), Malaysia, supporting GIS and geospatial education. I am passionate about advancing geospatial science and innovative research to address environmental challenges and support sustainable development.</p>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <p>My M.Sc. thesis models groundwater contaminant transport in shallow aquifers across heterogeneous topographic and land-use patterns in Bangladesh. My B.Sc. research project mapped soil salinity in the coastal region using topographic and vegetation data.</p>
+      <ul class="tags">
+        <li>Environmental monitoring and risk assessment</li>
+        <li>Vegetation dynamics and ecosystem monitoring</li>
+        <li>Remote sensing, GIS and Earth observation</li>
+        <li>Coastal and inland environmental processes</li>
+        <li>Climate extremes and vulnerability</li>
+      </ul>
+    </section>
+
+    <section id="news">
+      <h2>News</h2>
+      <ul class="news">
+        <li><time>Sep 2025</time><span>Started as Teaching Assistant at Universiti Pendidikan Sultan Idris, Malaysia.</span></li>
+        <li><time>Feb 2025</time><span>Started my M.Sc. in Geography and Environment at Islamic University, Kushtia.</span></li>
+        <li><time>Jul 2024</time><span>Joined the Department of Applied Chemistry and Chemical Engineering as a research assistant.</span></li>
+        <li><time>Jun 2024</time><span>Joined a UGC-funded project at the Geospatial Analysis and Climate Modelling Laboratory.</span></li>
+      </ul>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <p>My name is in bold. <a href="https://scholar.google.com/scholar?q=Md.+Kamrul+Hossain+Geography+Environment">Google Scholar</a> has the full list. Status is as reported in my CV.</p>
+      <div id="pubs"></div>
+
+      <h3 class="sub">Book chapters</h3>
+      <ul class="pubs">
+        <li class="pub"><h4><a href="https://doi.org/10.1016/B978-0-443-30204-6.00007-3">Advancements in remote sensing and GIS for water resource management and SDG monitoring</a></h4><p class="authors">M. E. Huq, D. Lopez-Carr, A. Tariq, X. Wu, J. Wu, Y. Dong, … <b>M. K. Hossain</b></p><p class="venue">Utilizing Earth Observation Data in Reaching Sustainable Development Goals, pp. 189–218 · Elsevier · 2026</p></li>
+        <li class="pub"><h4>Geospatial assessment of iron and arsenic contamination in shallow groundwater and ANN-based child-specific safe water intake prediction in coastal aquifers of Bangladesh<span class="badge">In press</span></h4><p class="authors"><b>M. K. Hossain</b>, R. I. Zerin, M. A. Rahman, M. H. Mou, I. Ara, M. Haque, M. E. Huq, M. A. Kabir</p><p class="venue">Coastal and Marine Disaster in South Asia · Springer Nature · 2026</p></li>
+      </ul>
+
+      <h3 class="sub">Conference abstracts</h3>
+      <ul class="pubs">
+        <li class="pub"><p class="authors">Spatial distribution and risk assessment of metal pollutants in the Buriganga River impacted by urban-industrial activities</p><p class="venue">ICESRM 2025</p></li>
+        <li class="pub"><p class="authors">Geospatial assessment of climate-driven soil salinity dynamics across diverse topographic features and vegetation influences in coastal Bangladesh</p><p class="venue">ICGSDG 2025</p></li>
+        <li class="pub"><p class="authors">Assessment of iron and arsenic in groundwater and associated health risks for schoolchildren in Mujibnagar, Bangladesh: Towards safe drinking water guidelines using ANN modeling</p><p class="venue">ICLESDS 2025</p></li>
+        <li class="pub"><p class="authors">Seasonal patterns of atmospheric pollutants (PM2.5, PM10, SO₂, NO₂) and AirQ+ based long-term health risk modelling in Bangladesh</p><p class="venue">ICESGE, University of Dhaka · 2025</p></li>
+        <li class="pub"><p class="authors">Anthropogenic drivers of heavy metal pollution in the Shitalakshya River: Distribution across environmental compartments and related ecological and human health risks</p><p class="venue">2nd ICFS: ITGI</p></li>
+      </ul>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <ul class="edu">
+        <li><b>Teaching Assistant</b><span>Department of Geography and Environment, Universiti Pendidikan Sultan Idris, Perak, Malaysia (remote) · Sep 2025 – present</span><span>Supporting undergraduate GIS and Programming in GIS courses with practical sessions, materials and mentoring in remote sensing and spatial analysis.</span></li>
+        <li><b>Research Assistant</b><span>Department of Applied Chemistry and Chemical Engineering, Islamic University, Kushtia · Jul 2024 – Jul 2025</span><span>Research design, field data collection, geospatial and statistical analysis, and manuscript preparation.</span></li>
+        <li><b>Research Assistant</b><span>Geospatial Analysis and Climate Modelling Laboratory · UGC-funded project · Jun 2024 – Jun 2026</span><span>GIS and remote sensing for urban heat islands, coastal multi-hazard vulnerability and long-term forest dynamics, using Google Earth Engine.</span></li>
+        <li><b>Research Assistant</b><span>Medical and Environmental Biotechnology Laboratory · UGC-NST funded project · Jul 2023 – Jun 2025</span><span>Soil quality assessment in coastal and inland regions, including soil microbial composition.</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education and training</h2>
+      <ul class="edu">
+        <li><b>M.Sc. in Geography and Environment</b> (CGPA 3.95 / 4.00)<span>Islamic University, Kushtia · Feb 2025 – Aug 2026</span></li>
+        <li><b>B.Sc. in Geography and Environment</b> (CGPA 3.64 / 4.00)<span>Islamic University, Kushtia · Jan 2019 – Jan 2025</span></li>
+        <li><b>Training</b><span>Python and MATLAB for data analysis · ISO 14001:2015 Environmental Management Systems · ESRI-certified GIS and remote sensing · HEC-HMS hydrologic modeling (UNESCO)</span></li>
+      </ul>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="edu">
+        <li><b>Programming</b><span>Python (working knowledge), R (intermediate)</span></li>
+        <li><b>Statistics</b><span>MS Excel, SPSS, JMP, OriginPro, GraphPad Prism, PRIMER, NVivo</span></li>
+        <li><b>Geospatial</b><span>ArcGIS Pro, QGIS, Google Earth Engine, ENVI, ERDAS</span></li>
+        <li><b>Remote sensing</b><span>Supervised and unsupervised classification, spectral indices (NDVI, NDWI, NDBI, SAVI), change detection</span></li>
+        <li><b>Data collection</b><span>KoboToolbox, ODK, Google Forms, Microsoft Forms</span></li>
+      </ul>
+    </section>
+  </main>
+</div>
+<footer>© <span id="y"></span> Md. Kamrul Hossain. Layout inspired by <a href="https://amimulhasan.github.io/">amimulhasan.github.io</a>.</footer>
+
+<script>
+var G=[
+["Published",[
+["Geospatial analysis of soil salinity dynamics: Exploring topographic and vegetation influences in coastal Bangladesh","Hossain, M. K., Kabir, M. A., Molla, M. O. F., Hossain, M. A., Khatun, M. S., Lima, M. N. J., & Islam, R.","Geosystems and Geoenvironment · 2025","10.1016/j.geogeo.2025.100418"],
+["Global relevant concentration of emerging contaminants: species sensitivity distributions and ecological risks to aquatic organisms – a comprehensive data synthesis","Hossain, M. K., Anu, M. A., Islam, F., Molla, M. O. F., Jahan, S. A. A., & Islam, R.","Hygiene and Environmental Health Advances · 2025","10.1016/j.heha.2025.100141"],
+["Spatial distribution and AirQ+-based health risk analysis of particulate matter in Bangladesh’s industrial hubs","Hossain, M. K., Zerin, R. I., Rashid, H., Kakon, U. S. P., Trina, M. S. S., Eva, L. A., et al.","Water, Air, & Soil Pollution, 237, 660 · 2026","10.1007/s11270-026-09294-7"],
+["Integrated spatial analysis and Gaussian dispersion modelling of airborne particulate matter from rice processing mill hubs in rural Bangladesh and associated public health risks","Zerin, R. I., Hossain, M. K., Rashid, H., Tasnim, S., et al.","Environmental Science and Pollution Research · 2026","10.1007/s11356-026-38036-9"],
+["Groundwater quality assessment and health risk evaluation for schoolchildren in Mujibnagar, Bangladesh: Safe consumption guidelines using artificial neural network modeling","Molla, M. O. F., Kabir, M. A., Hossain, M. K., et al.","Environmental Geochemistry and Health · 2025","10.1007/s10653-025-02627-1"],
+["Spatial assessment of lead contamination, essential nutrient status, and ecological and human-health risks in agricultural soils surrounding a used lead-acid battery recycling site in Bangladesh","Razzak, M. A., Hossain, M. K., Zerin, R. I., et al.","Total Environmental Advances · 2026","10.1016/j.teadva.2026.200176"],
+["Comparative hydrogeochemical characterization and environmental controls on groundwater quality, irrigation suitability, and health risk across northern and coastal hydrological settings of Bangladesh","Ara, I., Zerin, R. I., Eva, L. A., Hossain, M. K., et al.","Cleaner Water, 5, 100194 · 2026","10.1016/j.clwat.2025.100194"],
+["Emerging insights into low-impact development (LID) strategy for urban flood resilience under climate change","Huq, M. E., López-Carr, D., Isa, N. K. M., et al., Hossain, M. K., et al.","Environmental Development, 58, 101430 · 2026","10.1016/j.envdev.2026.101430"],
+["Spatio-temporal assessment of environmental change in Kushtia, Bangladesh (1998–2023) using remote sensing-based environmental indices","Hossain, M. A., Islam, M. R., Yesmin, T., Sultana, R., Hossain, M. K., & Islam, R.","Environmental Challenges, 19, 101167 · 2025","10.1016/j.envc.2025.101167"],
+["Geostatistical modeling of soil physicochemical properties and environmental drivers in agro-industrial landuse systems in Bangladesh","Zerin, R. I., Ara, I., Ali, S., Hossain, M. K., et al.","Geomatica · 2025","10.1016/j.geomat.2025.100075"],
+["Heavy metal contamination in pangas catfish of farm ponds aquaculture in different locations in Bangladesh: A risk assessment study","Sachchu, M. M. H., Hasan, M., Hossain, M. K., et al.","Food Chemistry Advances · 2025","10.1016/j.focha.2025.101044"],
+["Physicochemical, heavy metal, and microbial risk assessment of harvested rainwater in coastal Koyra, Bangladesh","Anjum Eva, L., Ara, I., Rahman, M. A., et al., Hossain, M. K., & Kabir, M. A.","Journal of Water, Sanitation and Hygiene for Development · 2026","10.2166/washdev.2026.208"]
+],""],
+["Accepted",[
+["Integrated assessment of trace element contamination in industrialized river ecosystems of Bangladesh: Bioaccumulation, ecological risk, human health risk, and fish consumption thresholds","Islam, F., Islam, R., Hossain, M. K., et al.","Environmental Science and Pollution Research","" ]
+],"Accepted"],
+["Under review",[
+["Terrain-controlled distribution of groundwater iron and arsenic and ANN-based prediction of safe drinking water consumption limits in Jaypurhat Sadar Upazila, Bangladesh","Hossain, M. K., Zerin, R. I., Rahman, M. A., Liu, W., et al.","Discover Geoscience","" ],
+["Multi-compartment trace metal contamination in the Buriganga River, Bangladesh: Environmental partitioning, bioaccumulation patterns, and implications for human exposure","Hossain, M. K., Islam, R., Asha, S. M. A. A., et al.","Archives of Environmental Contamination and Toxicology","" ],
+["Geospatially integrated PVI–SVI approach for multi-hazard vulnerability assessment in the exposed coastal regions of Bangladesh using the Gornitz CVI technique","Khatun, M. S., Hossain, M. K., Kabir, M. A., et al.","Arabian Journal of Geosciences","" ],
+["Seasonal dynamics of ambient air pollution, meteorological drivers, and attributable health burden: A long-term assessment in industrialized south-central Bangladesh","Hossain, M. K., Zerin, R. I., Raju, M. I. H., et al.","Science of the Total Environment","" ],
+["Comparative assessment of groundwater quality, irrigation suitability, and human health risks in industrial coastal and non-industrial inland regions of Bangladesh","Ara, I., Zerin, R. I., Eva, L. A., Hossain, M. K., et al.","H2Open Journal","" ]
+],"Under review"]
+];
+var h="";
+G.forEach(function(g){
+  h+='<h3 class="sub">'+g[0]+'</h3><ul class="pubs">';
+  g[1].forEach(function(p){
+    var t=p[3]?'<a href="https://doi.org/'+p[3]+'">'+p[0]+'</a>':p[0];
+    var b=g[2]?'<span class="badge'+(g[2]==="Accepted"?' ok':'')+'">'+g[2]+'</span>':'';
+    h+='<li class="pub"><h4>'+t+b+'</h4><p class="authors">'+p[1].replace(/Hossain, M\. K\./g,'<b>Hossain, M. K.</b>')+'</p><p class="venue">'+p[2]+'</p></li>';
+  });
+  h+='</ul>';
+});
+document.getElementById("pubs").innerHTML=h;
+
+var r=document.documentElement;
+try{var s=localStorage.getItem("theme");if(s)r.setAttribute("data-theme",s)}catch(e){}
+document.getElementById("theme").onclick=function(){
+  var d=r.getAttribute("data-theme");
+  if(!d)d=matchMedia("(prefers-color-scheme:dark)").matches?"dark":"light";
+  d=d==="dark"?"light":"dark";
+  r.setAttribute("data-theme",d);
+  try{localStorage.setItem("theme",d)}catch(e){}
+};
+document.getElementById("y").textContent=new Date().getFullYear();
+
+var links=[].slice.call(document.querySelectorAll("#nav a"));
+var secs=links.map(function(a){return document.querySelector(a.getAttribute("href"))});
+function spy(){
+  var y=window.scrollY+120,cur=0;
+  secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+  links.forEach(function(a,i){a.classList.toggle("on",i===cur)});
+}
+addEventListener("scroll",spy,{passive:true});spy();
+</script>
+</body>
+</html>
